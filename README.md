@@ -5,6 +5,8 @@
 ![Wayland](https://img.shields.io/badge/display-Sway%20%2B%20Chromium-orange)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-Browser%20Mod%20%2B%20MQTT%20Discovery-41BDF5)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/alex-military)
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/Z8L52A8URQ)
 
 **Turn any Orange Pi, Raspberry Pi, or Linux mini PC into a sleek, always-on Home Assistant wall display with a single command.**
 
@@ -29,6 +31,7 @@ curl -sSL https://raw.githubusercontent.com/alex-military/ez-wall-display/main/i
 - [Management Commands & Configuration](#management-commands--configuration)
 - [Troubleshooting](#troubleshooting)
 - [Project Structure](#project-structure)
+- [Support & Donations](#support--donations)
 - [License](#license)
 
 ---
@@ -304,6 +307,22 @@ ez-wall-display/
 ├── LICENSE                                 # MIT
 └── README.md
 ```
+
+---
+
+## Support & Donations
+
+If `ez-wall-display` saved you time or helped you turn an old board into a clean Home Assistant wall display, consider supporting its ongoing development:
+
+<p align="left">
+  <a href="https://github.com/sponsors/alex-military" target="_blank">
+    <img src="https://img.shields.io/badge/Sponsor-GitHub-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=EA4AAA" alt="Sponsor on GitHub" height="38">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://ko-fi.com/Z8L52A8URQ" target="_blank">
+    <img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Support on Ko-fi" height="38">
+  </a>
+</p>
 
 ---
 
