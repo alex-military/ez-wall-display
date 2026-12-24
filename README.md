@@ -18,6 +18,10 @@
 curl -sSL https://raw.githubusercontent.com/alex-military/ez-wall-display/main/install.sh | sudo bash
 ```
 
+<p align="center">
+  <img src="assets/preview.jpg" alt="ez-wall-display running Home Assistant on a 14-inch HDMI touchscreen" width="850">
+</p>
+
 ---
 
 ## Table of Contents
