@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Home Assistant Splash
+Description=A theme that features a blank background with the HA logo.
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/ha-splash
+ScriptFile=/usr/share/plymouth/themes/ha-splash/ha-splash.script
